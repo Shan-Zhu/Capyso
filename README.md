@@ -1,3 +1,3 @@
 # Capyso
 
-Capybara doing sci.
+Your research never sleeps. But you should.
